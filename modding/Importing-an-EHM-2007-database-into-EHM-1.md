@@ -41,7 +41,7 @@ Note that once the database has been imported, the `import_config.cfg` file no l
 # STEP 2: Copy the database to your \data\database\ folder
 You should copy your EHM 2007 database files into a new sub-folder within your `\data\database\` folder:
 
-[[/images/import_an_EHM_2007_database_02.png|Image of database sub-folder structure]]
+[[/modding/images/import_an_EHM_2007_database_02.png|Image of database sub-folder structure]]
 
 # STEP 3: Import the database using the Convert function in EHM:EA
 Load EHM 1 and click on `Database Editor -> Convert 2007 DB` from the main menu screen.
