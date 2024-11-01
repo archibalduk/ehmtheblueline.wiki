@@ -20,7 +20,7 @@ You can find the installation in Steam as follows:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\backgrounds\awards`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `awards` folder.|
 |File name format:|Name of award as shown in the database. E.g. `national hockey league conn smythe trophy.png`|
 
@@ -29,7 +29,7 @@ You can find the installation in Steam as follows:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\backgrounds\clubs` (clubs)<br/>`\data\pictures\backgrounds\nations` (national teams)|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders (NA):|North American club images should be placed in a sub-folder matching the name of their league. E.g. `\data\pictures\backgrounds\clubs\american hockey league\hartford wolf pack.png`|
 |Sub-folders (RoW):|Non-North American club images should be placed in a sub-folder matching the name of their nation. E.g. `\data\pictures\backgrounds\clubs\great britain\belfast giants.png`|
 |File name format:|Name of club as shown in the database. E.g. `philadelphia flyers.png`<br/>National teams use the nation's three letter abbreviation as shown in the database. E.g. `can.png`|
@@ -39,7 +39,7 @@ You can find the installation in Steam as follows:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\backgrounds\comps`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `comps` folder.|
 |File name format:|Name of competition as shown in the database. E.g. `national hockey league.png`|
 
@@ -60,7 +60,7 @@ You can find the installation in Steam as follows:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\players`|
-|Image format:|.png or .jpg (.png takes precedence)|
+|File format:|.png or .jpg (.png takes precedence)|
 |Sub-folders:|There should not be any sub-folders in the `players` folder.|
 |File name format:|Name of player and date of birth (in d_m_yyyy format) as shown in the database. Spaces must be replaced with an underscore. E.g. `Alexander_Ovechkin_17_9_1985.png`|
 
@@ -69,7 +69,7 @@ You can find the installation in Steam as follows:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\nonplayers`|
-|Image format:|.png or .jpg (.png takes precedence)|
+|File format:|.png or .jpg (.png takes precedence)|
 |Sub-folders:|There should not be any sub-folders in the `nonplayers` folder.|
 |File name format:|Name of non-player and date of birth (in d_m_yyyy format) as shown in the database. Spaces must be replaced with an underscore. E.g. `John_Tortorella_24_6_1958.png`|
 
@@ -89,7 +89,7 @@ Each of the `logos` folders mentioned below supports four sizes of logo:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\logos\awards\huge`<br/>`\data\pictures\logos\awards\large`<br/>`\data\pictures\logos\awards\medium`<br/>`\data\pictures\logos\awards\small`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `huge`, `large`, `medium` or `small` size folders.|
 |File name format:|Name of award as shown in the database. E.g. `national hockey league conn smythe trophy.png`|
 
@@ -99,7 +99,7 @@ Each of the `logos` folders mentioned below supports four sizes of logo:
 |--|--|
 |Folder path (clubs):|`\data\pictures\logos\clubs\huge`<br/>`\data\pictures\logos\clubs\large`<br/>`\data\pictures\logos\clubs\medium`<br/>`\data\pictures\logos\clubs\small`|
 |Folder path (national teams):|`\data\pictures\logos\nations\huge`<br/>`\data\pictures\logos\nations\large`<br/>`\data\pictures\logos\nations\medium`<br/>`\data\pictures\logos\nations\small`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders (NA):|Within each size folder, North American club images should be placed in a sub-folder matching the name of their league. E.g. `\data\pictures\logos\clubs\large\american hockey league\hartford wolf pack.png`|
 |Sub-folders (RoW):|Within each size folder, non-North American club images should be placed in a sub-folder matching the name of their nation. E.g. `\data\pictures\logos\clubs\large\great britain\belfast giants.png`|
 |Sub-folders (Road logos):|Road/away logos can be added by adding an `away` sub-folder within the relevant competition/nation sub-folder. E.g. `\data\pictures\logos\clubs\large\american hockey league\away\hartford wolf pack.png` or `\data\pictures\logos\clubs\large\great britain\away\belfast giants.png`|
@@ -110,7 +110,7 @@ Each of the `logos` folders mentioned below supports four sizes of logo:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\logos\comps\huge`<br/>`\data\pictures\logos\comps\large`<br/>`\data\pictures\logos\comps\medium`<br/>`\data\pictures\logos\comps\small`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `huge`, `large`, `medium` or `small` size folders.<br/><br/>However, it is permissible to have a `national hockey league` sub-folder within each size folder for each conference logo. E.g. `\data\pictures\logos\comps\large\national hockey league eastern conference.png`. It might be possible to use this same method for other leagues' conferences but this has not been tested.|
 |File name format:|Name of competition as shown in the database. E.g. `national hockey league.png`|
 
@@ -123,7 +123,7 @@ News images are alternative images shown for news items relating to the award, c
 | | |
 |--|--|
 |Folder path:|`\data\pictures\news\awards`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `awards` folder.|
 |File name format:|Name of award as shown in the database. E.g. `national hockey league conn smythe trophy.png`|
 
@@ -132,7 +132,7 @@ News images are alternative images shown for news items relating to the award, c
 | | |
 |--|--|
 |Folder path:|`\data\pictures\news\clubs` (clubs)<br/>`\data\pictures\news\nations` (national teams)|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders (NA):|North American club images should be placed in a sub-folder matching the name of their league. E.g. `\data\pictures\pictures\news\clubs\american hockey league\hartford wolf pack.png`|
 |Sub-folders (RoW):|Non-North American club images should be placed in a sub-folder matching the name of their nation. E.g. `\data\pictures\pictures\news\clubs\great britain\belfast giants.png`|
 |Sub-folders (Sets):|Alternative logos can be added by adding an `set 1` and `set 2` sub-folder within the relevant competition/nation sub-folder. E.g. `\data\pictures\news\clubs\large\american hockey league\set 1\hartford wolf pack.png` or `\data\pictures\news\clubs\news\great britain\set 2\belfast giants.png`|
@@ -143,7 +143,7 @@ News images are alternative images shown for news items relating to the award, c
 | | |
 |--|--|
 |Folder path:|`\data\pictures\news\comps`|
-|Image format:|.png|
+|File format:|.png|
 |Sub-folders:|There should not be any sub-folders in the `comps` folder.|
 |File name format:|Name of competition as shown in the database. E.g. `national hockey league.png`|
 
@@ -152,7 +152,7 @@ News images are alternative images shown for news items relating to the award, c
 | | |
 |--|--|
 |Folder path:|`\data\pictures\news\players`|
-|Image format:|.png or .jpg (.png takes precedence)|
+|File format:|.png or .jpg (.png takes precedence)|
 |Sub-folders:|There should not be any sub-folders in the `players` folder.|
 |File name format:|Name of player and date of birth (in d_m_yyyy format) as shown in the database. Spaces must be replaced with an underscore. E.g. `Alexander_Ovechkin_17_9_1985.png`|
 
@@ -164,13 +164,13 @@ News images are alternative images shown for news items relating to the award, c
 | | |
 |--|--|
 |Folder path:|`\data\pictures\rinks\boards`|
-|Image format:|.png|
+|File format:|.png|
 
 ### Zoomed 2D view
 | | |
 |--|--|
 |Folder path:|`\data\pictures\rinks\boards\zoomed`|
-|Image format:|.png|
+|File format:|.png|
 
 ## Faceoff logos
 
@@ -190,7 +190,7 @@ The images should be in the following format:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\rinks\faceoff`|
-|Image format:|.png|
+|File format:|.png|
 |Dimensions:|100 x 100|
 |Sub-folders:|There should not be any sub-folders in the `faceoff` folder except for the `zoomed` sub-folder.|
 |File name format:|See above. E.g. `dallas stars_b4.png`|
@@ -199,7 +199,8 @@ The images should be in the following format:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\rinks\faceoff\zoomed`|
-|Image format:|.png|
+|File format:|.png|
+|Dimensions:|150 x 150|
 |Sub-folders:|There should not be any sub-folders in the `zoomed` folder.|
 |File name format:|See above. E.g. `dallas stars_b4.png`|
 
@@ -208,7 +209,8 @@ The images should be in the following format:
 | | |
 |--|--|
 |Folder path:|`\data\pictures\rinks`|
-|Image format:|.png|
+|File format:|.png|
+|Dimensions:|468 x 232|
 |Sub-folders:|There should not be any sub-folders in the `rinks` folder other than `faceoff` and `zoomed` above.|
 |File name format:|Name of club as shown in the database. E.g. `dallas stars.png`|
 
@@ -220,7 +222,7 @@ Skins belong in a sub-folder of `\data\skins`. Each sub-folder contains the file
 | | |
 |--|--|
 |Folder path:|`\data\sounds`|
-|Image format:|.wav|
+|File format:|.wav|
 |Sub-folders:|Club-specific goal horns belong in the `horns` sub-folder.|
 |Faceoff music:|Use the name format `music[x].wav` where `[x]` is a number starting at 1. E.g. `\data\sounds\music1.wav`|
 |Goal horns (generic):|The home goal horn is `\data\sounds\goal1.wav`. The road goal horn is `\data\sounds\goal2.wav`|
@@ -232,7 +234,7 @@ Skins belong in a sub-folder of `\data\skins`. Each sub-folder contains the file
 | | |
 |--|--|
 |Folder path:|`\data\pictures\logos\clubs\background\`|
-|Image format:|.png|
+|File format:|.png|
 |Dimensions:|400 x 98|
 |Sub-folders (NA):|North American club images should be placed in a sub-folder matching the name of their league. E.g. `\data\pictures\pictures\logos\clubs\background\american hockey league\hartford wolf pack.png`|
 |Sub-folders (RoW):|Non-North American club images should be placed in a sub-folder matching the name of their nation. E.g. `\data\pictures\logos\clubs\background\clubs\great britain\belfast giants.png`|
