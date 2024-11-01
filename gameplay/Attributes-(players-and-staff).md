@@ -164,7 +164,7 @@ CA uses a 1-200 scale with 1 being the lowest/worst and 200 being the best. A CA
 The below table provides a very rough as to how CA ratings typically correspond with in-game performance. When working on database projects, players within a league are typically rated within four brackets of CA: Elite, Good, Average and Poor. For example, the ratings for the NHL players would typically range from 110 (Poor) - 190 (Elite). The Average for a league (e.g. 140 for the NHL) should be roughly the average CA for players in that league. Clearly there are always exceptions to the rule and for leagues such as the NHL this is complicated by the fact that there are AHL/ECHL level players contracted to NHL teams who will spend much of their season on the AHL/ECHL affiliate roster.
 
 |Current Ability|NHL|NA Minor|CAN Maj Jr|Russia|Sweden|UK|
-|--|--|--|
+|--|--|--|--|--|--|--|
 |200|Generational e.g. Gretzky|
 |190|Elite|
 |180|||
@@ -198,10 +198,10 @@ PA uses negative values in addition to a 1-200 scale. The negative values are us
 |-4|50-80|
 |-5|70-100|
 |-6|90-120|
-|-7|110-140|quite rare – a good prospect with a decent chance of being a regular NHL player|
-|-8|130-160|rare – a top prospect with a good chance of being a talented NHL player|
-|-9|150-180|very rare – a top 10 prospect who is considered a can’t miss NHL talent|
-|-10|170-200|extremely rare – the top player available in a draft, but not every year|
+|-7|110-140|quite rare: a good prospect with a decent chance of being a regular NHL player|
+|-8|130-160|rare: a top prospect with a good chance of being a talented NHL player|
+|-9|150-180|very rare: a top 10 prospect who is considered a can't miss NHL talent|
+|-10|170-200|extremely rare: the top player available in a draft, but not every year|
 |-11|20-80|intended for very young, hard-to-predict players|
 |-12|40-100|intended for very young, hard-to-predict players|
 |-13|60-130|intended for very young, hard-to-predict players|
@@ -239,7 +239,7 @@ Since there are fewer defensive attributes than offensive, it is still possible 
 The below shows how CA determines player attributes in EHM 2005 and 2007:
 
 |CA|AVR|MIN|MAX|
-|--|--|
+|--|--|--|--|
 |200|14.0|8.0|20.0|
 |190|13.5|7.5|19.5|
 |180|13.0|7.0|19.0|
@@ -272,7 +272,7 @@ Examples:
 #### EHM 1
 (Unlike EHM 2005 and EHM 2007) EHM 1 does not have hard MIN and MAX limits. Instead, EHM 1 uses `Player Roles` (see below) to moderate player attributes. Approximate average attribute values are slightly different for EHM 1 as follows:
 
-|CA|AVR|MIN|MAX|
+|CA|AVR|
 |--|--|
 |200|16|
 |190|16|
