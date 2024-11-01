@@ -350,6 +350,14 @@ EHM 1 introduced `Player Roles` which impact how the game will adjust a player's
 # Non-players (staff)
 As with players, staff use the same 1-20 attribute ratings other than in respect of `Current Ability` and `Potential Ability` which follow the same ranges as per players above.
 
+|Attribute|Description|
+|--|--|
+|Attacking|1-8 = Defensive<br/>9-13 = No Preference<br/>14-20 = Attacking|
+|Directness|1-6 = Patient<br/>7-13 = No Preference<br/>14-20 = Straightforward|
+|Line Matching|15-20 = Likes to match|
+|Coaching Type|1-5 = Conditioning-based<br/>6-14 = General<br/>15-20 = Technique-based|
+|Style|High attacking + low directness = Flashy Attacking Style<br/>Low attacking + low directness = Patient Defensive Style|
+
 |||
 |--|--|
 |Finesse (passing style)|Finnesse forwards love this tactic.|
