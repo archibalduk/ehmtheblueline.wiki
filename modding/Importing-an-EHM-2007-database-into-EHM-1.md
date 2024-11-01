@@ -21,7 +21,7 @@ The two essential commands that you must use in the file are:
 
 The start year can be any year from 1970 (i.e. 1970\71) onwards.
 
-The default rule set determines what rules and league structures will be used. This value can be either 2006 (i.e. EHM 2007 rules and structures) or 2014 (i.e. the 2014\15 rules and structures).
+The default rule set determines what rules and league structures will be used. This value can be either 2006 (i.e. EHM 2007 rules and structures), 2014, 2015 or 2016 (i.e. 2014\15, 2015/16 or 2016/17 rules and structures).
 
 Optionally, it is possible to rename the league and tournament names on import (unlike EHM 2007, EHM 1 will accept renamed leagues):
 
@@ -43,7 +43,7 @@ You should copy your EHM 2007 database files into a new sub-folder within your `
 
 [[/modding/images/import_an_EHM_2007_database_02.png|Image of database sub-folder structure]]
 
-# STEP 3: Import the database using the Convert function in EHM:EA
+# STEP 3: Import the database using the Convert function in EHM 1
 Load EHM 1 and click on `Database Editor -> Convert 2007 DB` from the main menu screen.
 
 You will be prompted to select the EHM 2007 database to import. The start year is listed in brackets next to the name of each database. Click on `OK` and the game will start converting the database.
