@@ -1,14 +1,14 @@
 # Editing the salary cap
-1. Open the [EHM Assistant](https://ehmtheblueline.com/assistant) while a game is running;
-2. Once the data has loaded (this can take a long time on a slower computer) click `Competitions -> Financial Info Rules -> National Hockey League`;
+1. Open the [EHM Assistant](https://ehmtheblueline.com/assistant) while a game is running.
+2. Once the data has loaded (this can take a long time on a slower computer) click `Competitions -> Financial Info Rules -> National Hockey League`:
 
 [[/editing_saved_game/images/edit_salary_cap_01.png|EHM Assistant: Financial Info Rules]]
 
-3. The salary cap setting is located under `Salary Budgets`. The `Max Wage Budget` is the cap ceiling and the `Min Wage Budget` is the cap floor. You can update these values as needed. The best time to update these values is on 1st or 2nd July.
+3. The salary cap setting is located under `Salary Budgets`. The `Max Wage Budget` is the cap ceiling and the `Min Wage Budget` is the cap floor. You can update these values as needed. The best time to update these values is on 1st or 2nd July:
 
 [[/editing_saved_game/images/edit_salary_cap_02.png|EHM Assistant: Salary cap settings on Financial Info Rules screen]]
 
-4. The `Max Wage Budget` is the cap ceiling and the `Min Wage Budget` settings must also be changed via `Competitions -> Transfer Rules -> National Hockey League`;
+4. The `Max Wage Budget` is the cap ceiling and the `Min Wage Budget` settings must also be changed via `Competitions -> Transfer Rules -> National Hockey League`:
 
 [[/editing_saved_game/images/edit_salary_cap_03.png|EHM Assistant: Transfer Rules]]
 
