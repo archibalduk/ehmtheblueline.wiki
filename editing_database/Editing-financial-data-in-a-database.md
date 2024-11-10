@@ -1,5 +1,5 @@
 # Editing the salary cap
-This is a guide for editing databases. If you wish to edit a saved game [see here](/editing_saved_game/Editing-financial-data-in-a-saved-game.md).
+This is a guide for editing databases. If you wish to edit a saved game [see here](https://github.com/archibalduk/ehmtheblueline/wiki/Editing-financial-data-in-a-saved-game).
 
 ## 1. Locate the database you wish to edit
 The Premier Pivot Rosters can be found under `Steam\steamapps\workshop\content\301120\1428241604`. The TBL Rosters can be found under `Steam\steamapps\workshop\content\301120\567307051`. All of your Eastside Hockey Manager Steam Workshop items will be in the `Steam\steamapps\workshop\content\301120` folder structure.

@@ -1,5 +1,5 @@
 # Editing the salary cap
-This is a guide for editing saved games. If you wish to edit a database [see here](/editing_database/Editing-financial-data-in-a-database.md).
+This is a guide for editing saved games. If you wish to edit a database [see here](https://github.com/archibalduk/ehmtheblueline/wiki/Editing-financial-data-in-a-database).
 
 1. Open the [EHM Assistant](https://ehmtheblueline.com/assistant) while a game is running.
 2. Once the data has loaded (this can take a long time on a slower computer) click `Competitions -> Financial Info Rules -> National Hockey League`:
