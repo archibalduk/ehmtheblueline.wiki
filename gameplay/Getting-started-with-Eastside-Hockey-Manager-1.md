@@ -1,11 +1,29 @@
 # Purchasing EHM
 
+## Purchasing EHM
+
 EHM can only be installed via [Steam](https://store.steampowered.com/app/301120/Eastside_Hockey_Manager/) and you will first need to install the [Steam Client](https://store.steampowered.com/about/). There are two ways of purchasing EHM via Steam:
 
 1. Directly via Steam by searching for "Eastside Hockey Manager" and clicking on the "Add to Cart" button; or
 1. Purchase a Steam serial code via an authorised re-seller such as Humble Bundle which can then be redeemed via the Steam Client (click on Games -> Activate a Product on Steam via the menu in the Steam Client).
 
 It is well worth comparing the price between Steam and the likes of [Humble Bundle](https://www.humblebundle.com/store/eastside-hockey-manager) as one might be cheaper than the other. The standard price of EHM is US$19.99 / CA$21.99 / €19.99 / £14.99 but it is regularly on sale at a 75% discount (US$4.99 / CA$5.49 / €4.99 / £3.74).
+
+## Version 1.5 Beta
+
+We recommend opting-into the latest version 1.5 beta so that you have the most up-to-date version of the game. Whilst it is labelled as a beta, it is equally as stable as version 1.4. The Premier Pivot Rosters and the TBL Rosters require version 1.5 beta and so you must opt-into the beta in order to use these roster updates. If you find any roster updates do not appear in-game, it will be because you have not opted-into the latest beta.
+
+To opt-into the beta:
+
+1. Open Steam;
+1. Go to ‘Eastside Hockey Manager’ within your Steam Library;
+1. Right-click on the game and select `Properties`;
+1. Select the `Beta`;
+1. Via the `Select the beta you would like to opt into` dropdown, select `public beta`;
+1. This will now begin the download process for the Public Beta update; and
+1. Close the `Properties` panel by clicking the `X` in the top-right hand corner and launch the game when the download has completed.
+
+Further details regarding the beta can be found [here on Steam](https://store.steampowered.com/news/app/301120/view/3053979928402663397).
 
 # Downloading Addons
 
